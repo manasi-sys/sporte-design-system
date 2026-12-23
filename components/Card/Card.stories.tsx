@@ -11,11 +11,10 @@ const meta: Meta<typeof Card> = {
     docs: {
       description: {
         component: `
-A plain, unopinionated container — the one thing every card in Figma has in
-common (white background, grey-100 border, 16px radius). Figma has no
-generic "Card" component; it has several fully-composed cards (KPI display
-cards, a Venue Card) that all share this same container underneath two
-different content layouts and two different shadow treatments. Rather than
+A plain, unopinionated container — the shared base of every card (white
+background, grey-100 border, 16px radius). Composed cards such as KPI display
+cards and a venue card use this same container underneath different content
+layouts and two different shadow treatments. Rather than
 build a separate rigid component per layout, \`Card\` is just the shared
 shell — see the composed examples below for how the real layouts are built
 on top of it with ordinary flex/grid markup.
@@ -36,8 +35,8 @@ import { Card } from "@manasi-sys/sporte-design-system";
 \`\`\`
 
 ### Do
-- Use \`shadow="elevated"\` sparingly — it's the brand-tinted shadow Figma
-  reserves for KPI/metric cards you want to stand out, not for cards in
+- Use \`shadow="elevated"\` sparingly — it's the brand-tinted shadow
+  reserved for KPI/metric cards you want to stand out, not for cards in
   general.
 - Build specific card layouts (a stat card, a list-item card) by composing
   \`Card\` with your own content — don't wait for a dedicated component per
@@ -89,7 +88,7 @@ export const Shadows: Story = {
   ),
 };
 
-/** Matches Figma's "KPI display card 1" (Today's Revenue) exactly. */
+/** KPI display card: Today's Revenue. */
 export const StatCardExample: Story = {
   name: "Composed: Stat card",
   parameters: { controls: { disable: true } },
@@ -107,7 +106,7 @@ export const StatCardExample: Story = {
   ),
 };
 
-/** Matches Figma's "KPI display card 3" (Total Admins). */
+/** Wide KPI display card: Total Admins. */
 export const StatCardWideExample: Story = {
   name: "Composed: Stat card (wide)",
   parameters: { controls: { disable: true } },
@@ -125,7 +124,7 @@ export const StatCardWideExample: Story = {
   ),
 };
 
-/** Matches Figma's "Venue Card", now composed with the real Badge component. */
+/** Venue card, composed with the Badge component. */
 export const VenueCardExample: Story = {
   name: "Composed: List-item card",
   parameters: { controls: { disable: true } },

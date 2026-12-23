@@ -16,7 +16,7 @@
   --sporte-color-grey-700: #4a5565;
   --sporte-color-grey-900: #101828;
 
-  /* Brand — #327907 replaces Figma's literal #3F9B0B everywhere, see tokens/colors.ts */
+  /* Brand — #327907 replaces the original #3F9B0B everywhere, see tokens/colors.ts */
   --sporte-color-primary: #327907;
   --sporte-color-primary-tint: #e8f2e1;
   --sporte-color-primary-hover: #1ba9e6;

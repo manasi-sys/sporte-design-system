@@ -22,17 +22,12 @@ export interface NavItemProps extends CommonProps {
 }
 
 /**
- * From Figma's "Menu item" / "Menu item w/ dropdown" components. Active
- * background is `primary` at 10% opacity + a right border, matching
- * Figma's literal `rgba(63,155,11,0.1)` — the pre-replacement green at
- * 10%, now `primaryHoverTint` (`rgba(50,121,7,0.1)`) since #3F9B0B was
- * replaced system-wide. Text/icon color is unchanged between default and
- * active states — that's Figma's actual spec, not an oversight; only the
- * background and border change.
+ * Active background is `primaryHoverTint` (`rgba(50,121,7,0.1)`, the
+ * brand green at 10%) plus a right border. Text/icon color is unchanged
+ * between default and active; only the background and border change.
  *
- * Hover isn't in Figma. Uses the established blue-10%-tint convention for
- * row/list-item hover (set earlier for table rows), since a nav item is
- * the same kind of row.
+ * Hover uses the blue-10%-tint convention for row/list-item hover (set
+ * earlier for table rows), since a nav item is the same kind of row.
  */
 export function NavItem({ icon, label, active = false, href, onClick, items, defaultOpen = false, className }: NavItemProps) {
   const isGroup = Boolean(items);
@@ -83,13 +78,9 @@ export interface NavSubItemProps extends Pick<CommonProps, "label" | "active" | 
 }
 
 /**
- * From Figma's "Menu sub item" — a `chevron_forward`-prefixed nested link.
- * Material Symbols doesn't publish a "chevron_forward" icon (that's an
- * Android-internal resource name); `chevron_right` is the equivalent
- * published icon and renders identically.
+ * A chevron-prefixed nested link (`chevron_right`).
  *
- * "Active" isn't shown in Figma for sub-items (only one static example) —
- * derived here as text turning `primary` + semibold, lighter-weight than
+ * Active is shown as text turning `primary` + semibold, lighter-weight than
  * the parent's background treatment since nested items are already visually de-emphasized by indentation.
  */
 export function NavSubItem({ label, active = false, href, onClick, className }: NavSubItemProps) {

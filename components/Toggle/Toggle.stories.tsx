@@ -13,10 +13,9 @@ An on/off switch (\`<input type="checkbox" role="switch">\` under the hood)
 for settings that take effect immediately — unlike Checkbox, which implies
 a batch of choices submitted together.
 
-Figma only specifies ON/OFF; hover and disabled aren't in the file and are
-derived here following the same conventions used elsewhere (literal green
-when checked — a track color, held to the 3:1 non-text contrast rule, not
-4.5:1 text contrast — and the standard neutral-grey disabled treatment).
+When on, the track is brand green (a track color, held to the 3:1 non-text
+contrast rule, not 4.5:1 text contrast). Hover follows the conventions used
+elsewhere, and disabled uses the standard neutral-grey treatment.
 
 ### Usage
 

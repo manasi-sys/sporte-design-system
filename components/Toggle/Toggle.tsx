@@ -9,9 +9,9 @@ export interface ToggleProps extends Omit<InputHTMLAttributes<HTMLInputElement>,
 /**
  * Built on a real `<input type="checkbox" role="switch">` for native form
  * participation and screen-reader semantics, styled into a track/thumb via
- * `peer-*` variants — same pattern as Checkbox/RadioButton. Disabled state
- * and hover aren't in Figma (only ON/OFF); derived following the same
- * neutral-grey/AA-safe-fill treatment used everywhere else in this system.
+ * `peer-*` variants — same pattern as Checkbox/RadioButton. Disabled and
+ * hover states use the same neutral-grey/AA-safe-fill treatment used
+ * everywhere else in this system.
  */
 export const Toggle = forwardRef<HTMLInputElement, ToggleProps>(function Toggle(
   { label, className, id, disabled, ...props },

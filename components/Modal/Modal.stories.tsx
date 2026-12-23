@@ -16,10 +16,9 @@ const meta: Meta<typeof Modal> = {
       story: { inline: false, iframeHeight: 520 },
       description: {
         component: `
-Modal dialog. **There is no modal in the Figma file** — this is derived from
-existing tokens (confirmed with Manasi): a card-style panel (white, grey-100
-border, 16px radius, 24px padding), a grey-900 overlay at 50%, title + close
-button, optional footer. Max widths (400 / 512 / 640) are derived too.
+Modal dialog: a card-style panel (white, grey-100 border, 16px radius, 24px
+padding), a grey-900 overlay at 50%, title + close button, optional footer.
+Three max widths: 400 / 512 / 640.
 
 Built on the native \`<dialog>\` element, so focus is trapped inside, Esc
 closes it, the page behind is inert, and screen readers announce it as a

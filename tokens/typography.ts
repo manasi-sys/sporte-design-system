@@ -4,10 +4,9 @@
  *
  * The font is **Inter** (self-hosted via @fontsource-variable/inter, so no
  * CDN dependency and identical rendering on every platform), by explicit
- * request — Figma's file was drawn in SF Pro. The scale below is still
- * Figma's exact numbers, which were tuned for SF Pro: Inter is slightly
+ * request. The scale below was first tuned for SF Pro: Inter is slightly
  * wider, so the negative letter-spacing values (-0.43px etc.) may want a
- * second look once Figma is updated to Inter too.
+ * second look.
  */
 
 export const fontFamily = {

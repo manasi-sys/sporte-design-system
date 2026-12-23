@@ -25,11 +25,9 @@ const sizeClasses: Record<ModalSize, string> = {
 };
 
 /**
- * Not in Figma — derived from existing tokens (confirmed with Manasi):
- * card-style panel (white, grey-100 border, 16px radius, 24px padding), a
- * grey-900 overlay at 50%, title + close button, optional footer.
- * Max widths (400/512/640) are also derived; 512 matches the toast width
- * Figma does define.
+ * Built from the existing tokens (confirmed with Manasi): card-style panel
+ * (white, grey-100 border, 16px radius, 24px padding), a grey-900 overlay at
+ * 50%, title + close button, optional footer. Max widths 400/512/640.
  *
  * Built on the native <dialog> element + showModal(), so focus is trapped
  * inside, Esc is handled, the page behind is inert, and screen readers

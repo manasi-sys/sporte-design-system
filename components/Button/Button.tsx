@@ -6,8 +6,8 @@ import { Spinner } from "./Spinner";
 export type ButtonVariant = "primary" | "secondary" | "ghost" | "destructive";
 
 export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
-  /** Visual style. Figma defines primary/secondary exactly; ghost and
-   * destructive are derived from the same token set (see design-system README). */
+  /** Visual style: primary, secondary, ghost or destructive (see the
+   * design-system README). */
   variant?: ButtonVariant;
   /** Shows a spinner and disables interaction while an action is in flight. */
   isLoading?: boolean;

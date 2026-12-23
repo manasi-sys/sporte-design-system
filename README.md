@@ -3,12 +3,9 @@
 Shared React component library and design tokens for all SportE products —
 one visual identity, consumed independently by five separate product repos.
 
-Source of truth for visual design: [SportE Admin Dashboard Figma file](https://www.figma.com/design/JbSoXA2iZyySe5lFMZsrJ8/SportE-Admin-Dashboard?node-id=50-2&m=dev)
-("Style Guide" page). Token values in `/tokens` are read directly from that
-file, not approximated — see the code comments in each token file for exactly
-which Figma value backs each token, and which few values are clearly marked
-as derived (not in Figma) where the file didn't specify something (e.g. a
-hover color).
+Source of truth for design values: the token files in `/tokens`. The code
+comments there explain why each value was chosen, including the places where a
+color was adjusted for accessibility.
 
 ## Stack
 
@@ -79,8 +76,6 @@ npm run build-storybook
 ## Accessibility
 
 Every interactive component is checked against WCAG 2.1 AA as it's built:
-contrast ratios, keyboard focus visibility, and ARIA attributes. Where the
-Figma file's literal colors fail contrast (this has already come up once,
-for the primary green), that's called out explicitly in the token file and
-component docs rather than silently changed or silently shipped broken —
-see `tokens/colors.ts`.
+contrast ratios, keyboard focus visibility, and ARIA attributes. Where a color
+fails contrast and is kept anyway, that's called out explicitly in the token
+file and component docs rather than silently shipped — see `tokens/colors.ts`.

@@ -10,7 +10,7 @@ const meta: Meta<typeof Tabs> = {
     docs: {
       description: {
         component: `
-Underline tab bar from Figma's "Tab Bar" component — for switching between
+Underline tab bar — for switching between
 views within one screen (as opposed to \`NavItem\`, which is for the
 persistent sidebar).
 
@@ -32,7 +32,7 @@ const [value, setValue] = useState("overview");
 \`\`\`
 
 ### Do
-- Keep tab labels short enough to fit on one line — Figma's tabs don't wrap.
+- Keep tab labels short enough to fit on one line — tabs don't wrap.
 
 ### Don't
 - Don't use Tabs to navigate to a completely different section of the app (that's what the sidebar \`NavItem\` is for) — Tabs should switch content within the current page.
@@ -61,7 +61,7 @@ export const Default: Story = {
 };
 
 export const EachTabActive: Story = {
-  name: "Each tab active (matches Figma variants)",
+  name: "Each tab active",
   parameters: { controls: { disable: true } },
   render: () => (
     <div className="flex flex-col gap-4">

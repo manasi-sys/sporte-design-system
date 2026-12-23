@@ -10,9 +10,7 @@ const meta: Meta<typeof Icon> = {
       description: {
         component: `
 Every icon in this system is a **Google Material Symbols** icon (Outlined
-style) — the same icon set Figma's own exported assets already use (their
-layer names are literally Material Symbols' own naming convention, e.g.
-\`..._wght300_GRAD0_opsz24\`).
+style).
 
 Icon names come from the [Material Symbols library](https://fonts.google.com/icons) —
 pass the icon's snake_case name (\`"search"\`, \`"add"\`, \`"keyboard_arrow_down"\`) as \`name\`.

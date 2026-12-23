@@ -8,30 +8,27 @@ export interface GradientBackgroundProps extends HTMLAttributes<HTMLDivElement> 
 }
 
 /**
- * From Figma's "Gradient" frame (1440×1024): the page background (#F8F9FA,
- * `background` token) with two soft, blurred green/blue shapes. The shapes
- * are Figma's own exported vectors (blur baked in), committed as-is under
- * ./assets — not redrawn.
+ * Dashboard page background: the page colour (#F8F9FA, `background` token)
+ * with two soft, blurred green/blue shapes, stored as SVGs (blur baked in)
+ * under ./assets.
  *
- * Sizes are Figma's exact pixel values; positions are Figma's, anchored so
- * the layout scales sensibly: the top-left shape keeps Figma's 14.31% / 161px
- * offset, the bottom-right one keeps its 58.62% horizontal offset and sits
- * on the container's bottom edge (as it does in the 1024px-tall frame). At
- * exactly 1440×1024 it matches Figma pixel for pixel.
+ * Sizes are fixed pixel values, designed around a 1440×1024 screen and
+ * anchored so the layout scales sensibly: the top-left shape keeps a 14.31% /
+ * 161px offset, the bottom-right one keeps its 58.62% horizontal offset and
+ * sits on the container's bottom edge.
  */
 const boxes: Record<"topLeft" | "bottomRight", CSSProperties> = {
   topLeft: { left: "14.3056%", top: 161, width: 520.771, height: 624.048 },
-  // Figma mirrors this one horizontally.
+  // This one is mirrored horizontally.
   bottomRight: { left: "58.6181%", bottom: 0, width: 390.578, height: 468.036, transform: "scaleX(-1)" },
 };
 
 // The exported SVGs are larger than their layout box (the blur spills out);
-// Figma insets the image by these percentages of the box.
+// The image is inset by these percentages of the box.
 const bleed: CSSProperties = { position: "absolute", top: "-35.37%", right: "-35.14%", bottom: "-30.36%", left: "-44.26%" };
 
-// Deliberate deviation from Figma, by request: Figma's shapes read as too
-// strong on a real dashboard, so they're rendered at 70% of their exported
-// strength. Raise toward 1 to get back to Figma's exact look.
+// By request: at full strength the shapes read as too strong on a real
+// dashboard, so they're rendered at 70%. Raise toward 1 for a bolder look.
 const BLOB_OPACITY = 0.7;
 
 function Blob({ src, style }: { src: string; style: CSSProperties }) {

@@ -9,11 +9,9 @@ const meta: Meta<typeof Select> = {
     docs: {
       description: {
         component: `
-There's no dedicated "Select" component in the Figma file — this reuses the
-exact Input Fields container styling plus a chevron, matching the "User
-role" dropdown field in the Account Info Form (an input container + a
-\`keyboard_arrow_down\` icon). It's a native \`<select>\` under the hood for
-full keyboard and screen-reader support, just restyled.
+A dropdown that uses the same container styling as TextInput plus a chevron
+(\`keyboard_arrow_down\`). It's a native \`<select>\` under the hood for full
+keyboard and screen-reader support, just restyled.
 
 ### Usage
 

@@ -1,9 +1,6 @@
 /**
- * Color tokens — pulled directly from the "Typography & color" and "Status"
- * frames of the SportE Admin Dashboard Figma file (node 50:2).
- * Semantic mapping (success/error/warning/info) is confirmed by the Status
- * badge component in Figma, not invented — High=error, Medium=warning,
- * Low=success, Info=info use exactly these solid/tint pairs.
+ * Color tokens.
+ * Status mapping: High=error, Medium=warning, Low=success, Info=info.
  */
 
 export const neutral = {
@@ -12,7 +9,7 @@ export const neutral = {
   grey100: "#F3F4F6", // "Grey 4"
   grey300: "#99A1AF", // "Inactive"
   /**
-   * "Grey 3" in Figma, used there for small caption/meta text (timestamps,
+   * "Grey 3", intended for small caption/meta text (timestamps,
    * location labels, etc.) — but grey400-on-white only measures 2.53:1,
    * failing WCAG AA (needs 4.5:1). Confirmed system-wide rule: don't use
    * grey400 for text — use grey600 instead (darkening grey400 enough to
@@ -29,20 +26,19 @@ export const neutral = {
 
 export const brand = {
   /**
-   * Figma's literal "Color 1" swatch was #3F9B0B, which fails WCAG AA
+   * The original brand green, #3F9B0B, fails WCAG AA
    * contrast both as white-on-green fill (3.55:1) and as green-on-white
    * text (3.65:1) — both need 4.5:1 for 16px/500-weight text. By explicit
    * request, #3F9B0B has been replaced system-wide (buttons, text, borders,
    * checkboxes, radios, toggles) with this darkened shade — there is no
-   * longer a separate "literal Figma" vs. "accessible" pair of green
+   * longer a separate "original" vs. "accessible" pair of green
    * tokens; this is simply the system's one primary green now.
    */
   primary: "#327907",
   primaryTint: "#E8F2E1", // "Color 3"
   /**
    * Primary button hover switches to blue (accent.blue, "Color 2"),
-   * confirmed against Figma's own "Hover" button variant — this isn't a
-   * darkened primary at all.
+   * by design — this isn't a darkened primary at all.
    *
    * `primaryHover` is the *exact* literal accent blue (#1BA9E6) with white
    * text, by explicit design request. This is a KNOWN, ACCEPTED WCAG AA
@@ -52,14 +48,14 @@ export const brand = {
    * reapply either fix without checking first; if this needs to change
    * again, ask rather than assuming which prior fix to bring back.
    *
-   * `primaryActive` (pressed state, not in Figma at all) stays a separate,
+   * `primaryActive` (pressed state) stays a separate,
    * darker derived blue — dark enough that white text on it passes AA
    * (7.82:1) on its own, so it isn't part of this tradeoff.
    */
   primaryHover: "#1BA9E6",
   primaryActive: "#0E5878",
   /**
-   * Not in Figma. Secondary button hover washes to its own green at 10%
+   * Secondary button hover washes to its own green at 10%
    * opacity (rather than the blue interaction color above) — mirrors how
    * `accent.blueTint` is implemented (alpha over the accent color itself,
    * not a separately-authored swatch). Uses `primary` (#327907) as the base
@@ -84,27 +80,27 @@ export const accent = {
 } as const;
 
 /**
- * Semantic state colors — solid + tint pairs, exactly as defined by the
- * Status component variants (High/Medium/Low/Info) in Figma.
+ * Semantic state colors — solid + tint pairs for the status variants
+ * (High/Medium/Low/Info).
  */
 export const semantic = {
   // success/error's `solid` already passes AA as text on their own `tint`
   // (4.70:1 / 5.27:1) — no separate text color needed.
-  success: { solid: brand.primary, tint: "#E8F2E1" }, // Status: Low — same green as brand.primary (#327907), not Figma's literal #3F9B0B
+  success: { solid: brand.primary, tint: "#E8F2E1" }, // Status: Low — same green as brand.primary (#327907), not the original #3F9B0B
   error: {
     solid: "#C10007",
     tint: "#FFE2E2",
-    // Not in Figma — derived hover/active shades, same treatment as primary.
+    // Derived hover/active shades, same treatment as primary.
     hover: "#A30006",
     active: "#870005",
   },
   /**
-   * warning/info's literal `solid` FAILS WCAG AA as text on their own
+   * warning/info's `solid` FAILS WCAG AA as text on their own
    * `tint` (2.87:1 / 3.32:1 respectively — both need 4.5:1). Unlike
-   * primary/error, `solid` is kept at its literal Figma value here since
+   * primary/error, `solid` is kept at its brighter value here since
    * it may still be used for non-text purposes (icons, borders, chart
    * points) where the lower 3:1 non-text threshold applies and the
-   * brighter literal color is preferable. `text` is a separate, darkened
+   * brighter color is preferable. `text` is a separate, darkened
    * value for text-on-tint use (e.g. the Badge component) — confirmed
    * with Manasi rather than silently applied.
    */

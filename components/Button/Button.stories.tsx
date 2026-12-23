@@ -10,17 +10,15 @@ const meta: Meta<typeof Button> = {
     docs: {
       description: {
         component: `
-Buttons trigger a single action. **Primary** and **Secondary** come directly
-from the SportE Figma style guide; **Ghost** and **Destructive** are derived
-from the same token set (transparent + brand color, and the semantic error
-color) since the Figma file doesn't define them explicitly.
+Buttons trigger a single action. There are four variants: **Primary**,
+**Secondary**, **Ghost** (transparent + brand color) and **Destructive** (the
+semantic error color).
 
-**Primary** hovers to the accent blue (\`#1BA9E6\` exactly, confirmed against
-Figma's own "Hover" button variant) with white text. This is a **known,
-accepted WCAG AA contrast failure** (2.67:1, needs 4.5:1) — kept this way by
-explicit design request after two AA-safe alternatives (a darker blue, and
-dark text on hover) were both tried and reverted. Active/pressed (not in
-Figma) uses a separate, darker derived blue where white text does pass AA.
+**Primary** hovers to the accent blue (\`#1BA9E6\`) with white text. This is a
+**known, accepted WCAG AA contrast failure** (2.67:1, needs 4.5:1) — kept this
+way by explicit design request after two AA-safe alternatives (a darker blue,
+and dark text on hover) were both tried and reverted. Active/pressed uses a
+separate, darker blue where white text does pass AA.
 
 **Secondary** and **Ghost** hover to their *own* green at 10% opacity
 (\`rgba(50, 121, 7, 0.1)\`) rather than the blue, since both already read as

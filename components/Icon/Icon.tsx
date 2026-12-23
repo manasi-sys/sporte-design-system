@@ -2,12 +2,9 @@ import clsx from "clsx";
 import type { HTMLAttributes } from "react";
 
 /**
- * Icons across this system are Google Material Symbols (Outlined) — the
- * same icon set Figma's own assets already use (its exported icon layers
- * are literally named e.g. "visibility_off_..._wght300_GRAD0_opsz24",
- * Material Symbols' own naming for its variable-font axes).
+ * Icons across this system are Google Material Symbols (Outlined).
  *
- * Weight is fixed at 200 for the 24dp size (Figma/brand default), then
+ * Weight is fixed at 200 for the 24dp size (brand default), then
  * scaled proportionally for every other size: weight = 200 * (size / 24),
  * clamped to Material Symbols' valid 100–700 range. This keeps stroke
  * weight visually consistent as icons shrink or grow instead of every

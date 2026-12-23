@@ -13,11 +13,8 @@ export interface SelectProps extends Omit<SelectHTMLAttributes<HTMLSelectElement
 }
 
 /**
- * Same container styling as TextInput (Figma's Input Fields component) with
- * a chevron — matching the "User role" field in the Account Info Form,
- * which is a plain input container plus a `keyboard_arrow_down` icon.
- * There's no dedicated Select component in Figma; this is that pattern
- * generalized, not a separate invented style.
+ * Same container styling as TextInput with a chevron
+ * (`keyboard_arrow_down`), over a native select.
  */
 export const Select = forwardRef<HTMLSelectElement, SelectProps>(function Select(
   {

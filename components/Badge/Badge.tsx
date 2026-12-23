@@ -11,7 +11,7 @@ export interface BadgeProps extends HTMLAttributes<HTMLSpanElement> {
 }
 
 /**
- * Pulled from Figma's "Status" component (High/Medium/Low/Info), plus a
+ * Status variants (High/Medium/Low/Info), plus a
  * "neutral" variant added for generic tagging — not every one of the five
  * products will need semantic status colors, but all of them will need a
  * plain tag/label at some point.

@@ -1,6 +1,5 @@
 /**
- * Spacing scale. The Figma file has no dedicated "spacing" swatch frame,
- * but every padding/gap measured across its components (button py-10/px-24,
+ * Spacing scale. Every padding/gap across the components (button py-10/px-24,
  * badge px-12/py-2, input gap-8/p-11, card p-16/gap-16, icon gap-6 …) lands
  * exactly on Tailwind's default 4px-based scale (which already includes the
  * 2px/6px/10px half-steps). So rather than invent a parallel scale, this

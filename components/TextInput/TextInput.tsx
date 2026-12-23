@@ -64,9 +64,7 @@ export const TextInput = forwardRef<HTMLInputElement, TextInputProps>(function T
           hasError
             ? "border-error focus-within:border-error"
             : // Success reuses `primary`, not the `success` semantic token —
-              // `success` is the literal Figma green, which fails AA as text
-              // (same issue already fixed for buttons). `primary` is that
-              // same green, already darkened to pass.
+              // `primary` is the system's one green and passes AA as text.
               success
               ? "border-primary focus-within:border-primary"
               : "border-grey-100 hover:border-grey-300 focus-within:border-primary",

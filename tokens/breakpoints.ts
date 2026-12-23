@@ -1,7 +1,6 @@
 /**
- * Breakpoints. The Figma file is a desktop-only (1440px) admin-dashboard
- * spec with no responsive frames, so there's nothing to read values from
- * here — this is Tailwind's own default breakpoint scale, used as-is.
+ * Breakpoints. The admin dashboard was designed for desktop (1440px), so this
+ * is Tailwind's own default breakpoint scale, used as-is.
  */
 export const breakpoints = {
   sm: "640px",

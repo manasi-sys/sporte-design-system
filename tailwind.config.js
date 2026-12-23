@@ -22,10 +22,9 @@ export default {
           900: neutral.grey900,
         },
         primary: {
-          // #327907 — replaces Figma's literal #3F9B0B system-wide, see tokens/colors.ts.
+          // #327907 — replaces the original #3F9B0B system-wide, see tokens/colors.ts.
           DEFAULT: brand.primary,
-          // Interaction states are blue, confirmed against Figma's own
-          // "Hover" button variant — not a darkened green. See tokens/colors.ts.
+          // Interaction states are blue by design — not a darkened green. See tokens/colors.ts.
           hover: brand.primaryHover,
           active: brand.primaryActive,
           tint: brand.primaryTint,

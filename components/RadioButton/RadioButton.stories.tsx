@@ -12,11 +12,9 @@ const meta: Meta<typeof RadioButton> = {
 Same accessible pattern as Checkbox — a real \`<input type="radio">\`
 visually hidden under a styled circle, driven by \`peer-*\` variants.
 
-**Deviation from Figma:** Figma draws the checked radio's ring and dot in
-grey, while its checked Checkbox is green. Grey made a selected radio look
-disabled, so the checked state is brand green here, matching Checkbox. The
-unchecked ring is near-black (grey900) rather than Figma's grey700, and a disabled
-radio's label turns the same pale grey as its ring.
+The checked state is brand green, matching Checkbox, because a grey selected
+radio looks disabled. The unchecked ring is near-black (grey900), and a
+disabled radio's label turns the same pale grey as its ring.
 
 ### Usage
 

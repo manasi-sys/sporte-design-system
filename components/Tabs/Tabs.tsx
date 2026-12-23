@@ -13,13 +13,13 @@ export interface TabsProps {
 }
 
 /**
- * From Figma's "Tab Bar" component — underline-style tabs for switching
+ * Underline-style tabs for switching
  * between views/sections. Every tab reserves the same 5px bottom-border
  * space (transparent when inactive) so switching tabs doesn't shift
  * layout; only the active tab's border is colored, sitting flush over the
  * full-width 1px grey baseline from the container.
  *
- * Hover isn't in Figma — derived as a simple text darken, not the
+ * Hover is a simple text darken, not the
  * blue-tint row convention used elsewhere, since a tab reads as a label/
  * control rather than a row.
  */

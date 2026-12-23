@@ -16,15 +16,12 @@ const meta: Meta<typeof GradientBackground> = {
       story: { inline: false, iframeHeight: 560 },
       description: {
         component: `
-The dashboard page background from Figma's "Gradient" frame: the \`background\`
-colour (#F8F9FA) with two soft, blurred green/blue shapes. The shapes are
-Figma's own exported vectors, bundled inside the package (so there's nothing
-extra to host or load) — not redrawn.
+The dashboard page background: the \`background\` colour (#F8F9FA) with two
+soft, blurred green/blue shapes. The shapes are SVG files bundled inside the
+package, so there's nothing extra to host or load.
 
-Positions and sizes match Figma exactly at 1440×1024, but the shapes are
-rendered at 70% of Figma's strength — a deliberate, requested softening
-(Figma's version read as too strong). At other sizes the shapes keep their
-exact size; the top-left one keeps its offset from the top-left, and the
+The shapes are deliberately soft. At every screen size they keep their exact
+size; the top-left one keeps its offset from the top-left, and the
 bottom-right one stays on the bottom edge.
 
 ### Usage

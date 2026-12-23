@@ -7,16 +7,12 @@ export interface RadioButtonProps extends Omit<InputHTMLAttributes<HTMLInputElem
 }
 
 /**
- * Deliberate deviation from Figma: Figma's checked radio ("Variant2") draws
- * the ring and inner dot in grey (grey700), while its checked Checkbox is
- * brand green. Grey made a *selected* radio read as disabled, so the
- * checked state uses `primary` green instead, matching the Checkbox
- * (confirmed after Manasi pointed it out). The unchecked ring is grey900 (Figma has grey700; Manasi asked for darker).
+ * The checked state uses `primary` green, matching the Checkbox: a grey
+ * *selected* radio read as disabled (confirmed after Manasi pointed it
+ * out). The unchecked ring is grey900, at Manasi's request.
  *
- * The hover treatment ("Variant3": green border + light green fill, no
- * dot) is combined mechanically with the checked dot for a
- * checked-and-hovered state, since Figma only shows hover on the unchecked
- * radio.
+ * The hover treatment (green border + light green fill, no dot) is
+ * combined with the checked dot for a checked-and-hovered state.
  */
 export const RadioButton = forwardRef<HTMLInputElement, RadioButtonProps>(function RadioButton(
   { label, className, id, disabled, ...props },

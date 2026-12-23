@@ -15,7 +15,7 @@ and screen-reader friendly) with a styled box driven by Tailwind's
 input state, not extra JS.
 
 Colors use \`primary\` (#327907) — the one green token this system uses
-everywhere, replacing Figma's literal #3F9B0B swatch.
+everywhere.
 
 ### Usage
 

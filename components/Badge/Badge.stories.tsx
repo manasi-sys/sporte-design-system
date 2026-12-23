@@ -10,14 +10,13 @@ const meta: Meta<typeof Badge> = {
     docs: {
       description: {
         component: `
-Built from Figma's "Status" component (High/Medium/Low/Info) — a pill with
-a tint background and matching text color. \`neutral\` is added on top for
-generic tagging, since not every product needs semantic status colors.
+A status pill (High/Medium/Low/Info) with a tint background and matching text
+color. \`neutral\` is added for generic tagging, since not every product needs
+semantic status colors.
 
-Two of Figma's four literal colors fail WCAG AA as text on their own tint
-(Warning 2.87:1, Info 3.32:1) — both use a separate, minimally-darkened
-text color instead (confirmed with Manasi, not silently changed). Success
-and Error's literal colors already pass AA and are used as-is.
+The base Warning and Info colors fail WCAG AA as text on their own tint
+(2.87:1 and 3.32:1), so both use a separate, minimally-darkened text color
+(confirmed with Manasi). Success and Error already pass AA.
 
 ### Usage
 

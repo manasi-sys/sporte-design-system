@@ -10,15 +10,13 @@ const meta: Meta<typeof NavItem> = {
     docs: {
       description: {
         component: `
-Sidebar navigation row, from Figma's "Menu item" / "Menu item w/ dropdown"
-components. A plain \`NavItem\` is a leaf link; passing \`items\` (made of
-\`<NavSubItem>\`) turns it into a collapsible group header instead.
+Sidebar navigation row. A plain \`NavItem\` is a leaf link; passing \`items\`
+(made of \`<NavSubItem>\`) turns it into a collapsible group header instead.
 
-Active styling is a tint background + right border (matching Figma exactly
-— text/icon color don't change between default and active, only the
-background does). Hover isn't in Figma; it reuses the blue-10%-tint
-convention already established for table-row/list-item hover elsewhere in
-this system, since a nav row is the same kind of element.
+Active styling is a tint background + right border (text/icon color don't
+change between default and active, only the background does). Hover reuses the
+blue-10%-tint convention used for table-row/list-item hover elsewhere in this
+system, since a nav row is the same kind of element.
 
 ### Usage
 
@@ -38,7 +36,7 @@ import { NavItem, NavSubItem } from "@manasi-sys/sporte-design-system";
 
 ### Do
 - Use \`active\` to mark the current page/section — only one top-level item should usually be active at a time.
-- Keep a sidebar to one level of nesting (group → sub-items) — Figma doesn't define a third level.
+- Keep a sidebar to one level of nesting (group → sub-items).
 
 ### Don't
 - Don't set both \`href\` and treat it as a group — \`items\` always wins (a group header toggles, it doesn't navigate).

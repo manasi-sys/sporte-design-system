@@ -9,12 +9,9 @@ export interface CheckboxProps extends Omit<InputHTMLAttributes<HTMLInputElement
 
 /**
  * Checkbox border/fill uses `primary` (#327907), the one green token this
- * system now uses everywhere — Figma's literal #3F9B0B has been retired.
- * (Note: a checkbox's border/checkmark are graphical UI elements, governed
- * by WCAG 1.4.11 Non-text Contrast, 3:1 — not the 4.5:1 text threshold — so
- * even the original literal green would have cleared this one on its own;
- * it's using `primary` now purely for one consistent color, not because it
- * needed the AA fix here.)
+ * system uses everywhere. (A checkbox's border/checkmark are graphical UI
+ * elements, governed by WCAG 1.4.11 Non-text Contrast, 3:1 — not the 4.5:1
+ * text threshold.)
  */
 export const Checkbox = forwardRef<HTMLInputElement, CheckboxProps>(function Checkbox(
   { label, className, id, disabled, ...props },
@@ -50,7 +47,7 @@ export const Checkbox = forwardRef<HTMLInputElement, CheckboxProps>(function Che
         />
         {/* Deliberate exception to the usual size-scaled icon weight (which would
             give ~167 at 20px): a thin checkmark was hard to see on the green
-            fill, so it's pinned heavier, at Figma's 20px check_small size. */}
+            fill, so it's pinned heavier, at 20px. */}
         <Icon
           name="check"
           size={20}

@@ -10,10 +10,8 @@ const meta: Meta<typeof TextInput> = {
     docs: {
       description: {
         component: `
-Text input built from Figma's "Input Fields" component (44px height,
-12px radius, \`Shadow 1\` resting shadow). Figma only specifies a resting/
-placeholder state — hover, focus, disabled, and validation states aren't in
-the file, so they're derived here and called out below.
+Text input (44px height, 12px radius, resting shadow), with hover, focus,
+disabled and validation states described below.
 
 ### Usage
 
@@ -25,15 +23,14 @@ import { TextInput } from "@manasi-sys/sporte-design-system";
 <TextInput label="Email" errorText="Enter a valid email address" />
 \`\`\`
 
-### Not in Figma (derived)
+### States
 - **Hover**: border darkens slightly (\`grey-300\`).
 - **Focus**: border switches to \`primary\` plus a soft focus ring — same
   accessible green used for Button's focus ring, for one consistent focus
   color across the system.
 - **Validation (error/success)**: border + helper text color only, no icon
-  — confirmed with Manasi rather than guessed, since nothing like this
-  exists in the source file. Success reuses the \`primary\` token rather
-  than the \`success\` semantic color, because the literal Figma green fails
+  — confirmed with Manasi. Success reuses the \`primary\` token rather
+  than the \`success\` semantic color, because the original brand green failed
   AA as text (same fix already applied to buttons).
 
 ### Do
